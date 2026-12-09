@@ -1,0 +1,153 @@
+year,colony,direction,value_yen,source
+1900,Korea,Exp,7802911.408720146,ashstat_korea 6.3 / CD6.3.2 / Japan
+1901,Korea,Exp,8339470.895403731,ashstat_korea 6.3 / CD6.3.2 / Japan
+1902,Korea,Exp,7671474.98595604,ashstat_korea 6.3 / CD6.3.2 / Japan
+1903,Korea,Exp,10451485.03875631,ashstat_korea 6.3 / CD6.3.2 / Japan
+1904,Korea,Exp,17641212.113550358,ashstat_korea 6.3 / CD6.3.2 / Japan
+1905,Korea,Exp,23068783.041792672,ashstat_korea 6.3 / CD6.3.2 / Japan
+1906,Korea,Exp,22333030.954747528,ashstat_korea 6.3 / CD6.3.2 / Japan
+1907,Korea,Exp,29524361.7,ashstat_korea 6.3 / CD6.3.2 / Japan
+1908,Korea,Exp,24040465.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1909,Korea,Exp,21852245.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1910,Korea,Exp,25348085.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1911,Korea,Exp,34058436.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1912,Korea,Exp,40756013.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1913,Korea,Exp,40429055.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1914,Korea,Exp,39046962.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1915,Korea,Exp,41535102.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1916,Korea,Exp,52459319.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1917,Korea,Exp,72696036.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1918,Korea,Exp,117273413.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1919,Korea,Exp,184917679.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1920,Korea,Exp,143111717.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1921,Korea,Exp,156482573.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1922,Korea,Exp,160247036.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1923,Korea,Exp,167452350.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1924,Korea,Exp,211817026.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1925,Korea,Exp,234623614.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1926,Korea,Exp,248235850.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1927,Korea,Exp,269473827.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1928,Korea,Exp,295839921.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1929,Korea,Exp,315325841.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1930,Korea,Exp,278194196.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1931,Korea,Exp,217770365.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1932,Korea,Exp,258670063.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1933,Korea,Exp,339817196.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1934,Korea,Exp,439622621.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1935,Korea,Exp,558813765.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1936,Korea,Exp,647918073.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1937,Korea,Exp,735413504.0,ashstat_korea 6.3 / CD6.3.2 / Japan
+1900,Korea,Imp,7232416.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1901,Korea,Imp,7443349.238095238,ashstat_korea 6.3 / CD6.3.1 / Japan
+1902,Korea,Imp,6660379.428571428,ashstat_korea 6.3 / CD6.3.1 / Japan
+1903,Korea,Imp,7666130.476190476,ashstat_korea 6.3 / CD6.3.1 / Japan
+1904,Korea,Imp,5800069.428571428,ashstat_korea 6.3 / CD6.3.1 / Japan
+1905,Korea,Imp,5546035.476190476,ashstat_korea 6.3 / CD6.3.1 / Japan
+1906,Korea,Imp,7190577.904761905,ashstat_korea 6.3 / CD6.3.1 / Japan
+1907,Korea,Imp,12918960.42857143,ashstat_korea 6.3 / CD6.3.1 / Japan
+1908,Korea,Imp,10963353.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1909,Korea,Imp,12081738.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1910,Korea,Imp,15378643.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1911,Korea,Imp,13340551.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1912,Korea,Imp,15369009.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1913,Korea,Imp,25313897.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1914,Korea,Imp,28587019.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1915,Korea,Imp,40900829.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1916,Korea,Imp,42964072.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1917,Korea,Imp,64725650.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1918,Korea,Imp,137204875.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1919,Korea,Imp,199848854.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1920,Korea,Imp,169380887.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1921,Korea,Imp,197392646.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1922,Korea,Imp,197914762.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1923,Korea,Imp,241262427.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1924,Korea,Imp,306660013.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1925,Korea,Imp,317288716.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1926,Korea,Imp,338175745.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1927,Korea,Imp,330791114.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1928,Korea,Imp,333829337.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1929,Korea,Imp,309891023.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1930,Korea,Imp,240694825.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1931,Korea,Imp,249026967.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1932,Korea,Imp,282144296.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1933,Korea,Imp,315854449.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1934,Korea,Imp,407693582.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1935,Korea,Imp,485893879.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1936,Korea,Imp,518047263.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1937,Korea,Imp,572445017.0,ashstat_korea 6.3 / CD6.3.1 / Japan
+1900,Taiwan,Exp,8439033.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1901,Taiwan,Exp,8782258.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1902,Taiwan,Exp,9235290.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1903,Taiwan,Exp,11194788.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1904,Taiwan,Exp,10156311.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1905,Taiwan,Exp,13483833.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1906,Taiwan,Exp,15634341.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1907,Taiwan,Exp,19750445.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1908,Taiwan,Exp,20926859.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1909,Taiwan,Exp,24006803.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1910,Taiwan,Exp,29070095.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1911,Taiwan,Exp,33738791.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1912,Taiwan,Exp,43320573.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1913,Taiwan,Exp,42829985.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1914,Taiwan,Exp,39879148.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1915,Taiwan,Exp,40587492.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1916,Taiwan,Exp,49524621.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1917,Taiwan,Exp,67744503.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1918,Taiwan,Exp,70591357.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1919,Taiwan,Exp,90526766.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1920,Taiwan,Exp,112040844.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1921,Taiwan,Exp,93521168.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1922,Taiwan,Exp,82173435.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1923,Taiwan,Exp,71018125.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1924,Taiwan,Exp,86602060.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1925,Taiwan,Exp,129906280.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1926,Taiwan,Exp,121404784.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1927,Taiwan,Exp,121107991.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1928,Taiwan,Exp,132318204.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1929,Taiwan,Exp,140369672.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1930,Taiwan,Exp,123127117.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1931,Taiwan,Exp,114763307.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1932,Taiwan,Exp,133456947.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1933,Taiwan,Exp,149912395.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1934,Taiwan,Exp,176990724.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1935,Taiwan,Exp,218140837.0,taiwan_009.xlsx / 移入1896－1935年金額 / 移入総合計
+1936,Taiwan,Exp,243831529.0,taiwan_009.xlsx / 移入1936－1938年金額 / 移入総合計
+1937,Taiwan,Exp,277894924.0,taiwan_009.xlsx / 移入1936－1938年金額 / 移入総合計
+1900,Taiwan,Imp,4402110.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1901,Taiwan,Imp,7345956.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1902,Taiwan,Imp,7407498.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1903,Taiwan,Imp,9729459.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1904,Taiwan,Imp,10431307.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1905,Taiwan,Imp,13661500.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1906,Taiwan,Imp,18259528.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1907,Taiwan,Imp,17634673.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1908,Taiwan,Imp,24423387.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1909,Taiwan,Imp,36309500.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1910,Taiwan,Imp,47937252.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1911,Taiwan,Imp,51508302.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1912,Taiwan,Imp,47736306.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1913,Taiwan,Imp,40435927.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1914,Taiwan,Imp,45738116.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1915,Taiwan,Imp,60192896.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1916,Taiwan,Imp,80619811.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1917,Taiwan,Imp,105496892.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1918,Taiwan,Imp,105600503.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1919,Taiwan,Imp,141885540.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1920,Taiwan,Imp,180816113.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1921,Taiwan,Imp,128896879.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1922,Taiwan,Imp,127301486.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1923,Taiwan,Imp,169442365.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1924,Taiwan,Imp,211098223.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1925,Taiwan,Imp,215248807.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1926,Taiwan,Imp,202109583.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1927,Taiwan,Imp,202078577.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1928,Taiwan,Imp,214521597.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1929,Taiwan,Imp,238705289.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1930,Taiwan,Imp,218633341.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1931,Taiwan,Imp,201424107.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1932,Taiwan,Imp,222682738.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1933,Taiwan,Imp,230746911.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1934,Taiwan,Imp,279410271.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1935,Taiwan,Imp,314200483.0,taiwan_008.xlsx / 移出1896－1935年金額 / 移出総合計
+1936,Taiwan,Imp,358894998.0,taiwan_008.xlsx / 移出1936－1938年金額 / 移出総合計
+1937,Taiwan,Imp,410258886.0,taiwan_008.xlsx / 移出1936－1938年金額 / 移出総合計

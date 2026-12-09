@@ -1,0 +1,26 @@
+year,yearbook_row,direction,yearbook_thousand_yen,cow_musd,cow_source,implied_yen_per_usd
+1930,総額 (total),imports,1546051,767.3,National file total,2.015
+1929,総額 (total),imports,2216240,1274.2,National file total,1.739
+1928,総額 (total),imports,2196315,1276.7,National file total,1.72
+1927,総額 (total),imports,2179154,1285.3,National file total,1.695
+1926,総額 (total),imports,2377484,1376.4,National file total,1.727
+1930,総額 (total),exports,1469852,727.7,National file total,2.02
+1929,総額 (total),exports,2148619,1200.0,National file total,1.791
+1928,総額 (total),exports,1971955,1116.3,National file total,1.767
+1927,総額 (total),exports,1992317,1129.4,National file total,1.764
+1926,総額 (total),exports,2044728,1138.7,National file total,1.796
+1930,北米合衆國 (USA),imports,442882,218.7,Dyadic file,2.025
+1929,北米合衆國 (USA),imports,654060,302.8,Dyadic file,2.16
+1928,北米合衆國 (USA),imports,625536,293.4,Dyadic file,2.132
+1927,北米合衆國 (USA),imports,673686,328.8,Dyadic file,2.049
+1926,北米合衆國 (USA),imports,680186,320.5,Dyadic file,2.122
+1930,北米合衆國 (USA),exports,506112,279.0,Dyadic file,1.814
+1929,北米合衆國 (USA),exports,914084,431.9,Dyadic file,2.117
+1928,北米合衆國 (USA),exports,826141,384.3,Dyadic file,2.15
+1927,北米合衆國 (USA),exports,833804,402.1,Dyadic file,2.074
+1926,北米合衆國 (USA),exports,860881,405.6,Dyadic file,2.122
+1930,英吉利 (UK),imports,92561,45.7,Dyadic file,2.025
+1929,英吉利 (UK),imports,153046,70.6,Dyadic file,2.169
+1928,英吉利 (UK),imports,164830,77.3,Dyadic file,2.132
+1927,英吉利 (UK),imports,153272,74.8,Dyadic file,2.049
+1926,英吉利 (UK),imports,170275,67.3,Dyadic file,2.529

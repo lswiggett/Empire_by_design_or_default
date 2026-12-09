@@ -1,0 +1,6 @@
+# Interpreter used for this project: /opt/anaconda3/bin/python (Python 3.13)
+pandas==2.2.3
+openpyxl==3.1.5
+networkx==3.4.2
+matplotlib==3.10.0
+pymupdf  # only for rendering the scanned PDFs to images; not used by the pipeline

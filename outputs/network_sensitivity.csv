@@ -1,0 +1,505 @@
+variant,year,pair,share_of_runs_together
+"baseline (3x, 80%)",1913,Japan + Korea,1.0
+"baseline (3x, 80%)",1913,Japan + Taiwan,1.0
+"baseline (3x, 80%)",1913,Japan + Kwantung,1.0
+"baseline (3x, 80%)",1913,Japan + China,1.0
+"baseline (3x, 80%)",1913,Japan + Hong Kong,1.0
+"baseline (3x, 80%)",1913,Japan + British Malaya,1.0
+"baseline (3x, 80%)",1913,Japan + Dutch East Indies,0.0
+"baseline (3x, 80%)",1913,Japan + India,0.0
+"baseline (3x, 80%)",1913,Japan + United States,0.0
+"baseline (3x, 80%)",1913,Japan + United Kingdom,0.0
+"baseline (3x, 80%)",1913,Japan + Germany,0.0
+"baseline (3x, 80%)",1913,United Kingdom + India,1.0
+"baseline (3x, 80%)",1913,United Kingdom + Australia,1.0
+"baseline (3x, 80%)",1913,United States + Canada,1.0
+"baseline (3x, 80%)",1913,Germany + France,0.0
+"baseline (3x, 80%)",1923,Japan + Korea,1.0
+"baseline (3x, 80%)",1923,Japan + Taiwan,1.0
+"baseline (3x, 80%)",1923,Japan + Kwantung,1.0
+"baseline (3x, 80%)",1923,Japan + Manchukuo,1.0
+"baseline (3x, 80%)",1923,Japan + China,1.0
+"baseline (3x, 80%)",1923,Japan + Hong Kong,1.0
+"baseline (3x, 80%)",1923,Japan + British Malaya,1.0
+"baseline (3x, 80%)",1923,Japan + Dutch East Indies,1.0
+"baseline (3x, 80%)",1923,Japan + India,0.0
+"baseline (3x, 80%)",1923,Japan + United States,0.25
+"baseline (3x, 80%)",1923,Japan + United Kingdom,0.0
+"baseline (3x, 80%)",1923,Japan + Germany,0.0
+"baseline (3x, 80%)",1923,United Kingdom + India,1.0
+"baseline (3x, 80%)",1923,United Kingdom + Australia,1.0
+"baseline (3x, 80%)",1923,United States + Canada,1.0
+"baseline (3x, 80%)",1923,Germany + France,0.0
+"baseline (3x, 80%)",1928,Japan + Korea,1.0
+"baseline (3x, 80%)",1928,Japan + Taiwan,1.0
+"baseline (3x, 80%)",1928,Japan + Kwantung,1.0
+"baseline (3x, 80%)",1928,Japan + Manchukuo,1.0
+"baseline (3x, 80%)",1928,Japan + China,1.0
+"baseline (3x, 80%)",1928,Japan + Hong Kong,1.0
+"baseline (3x, 80%)",1928,Japan + British Malaya,1.0
+"baseline (3x, 80%)",1928,Japan + Dutch East Indies,1.0
+"baseline (3x, 80%)",1928,Japan + India,0.0
+"baseline (3x, 80%)",1928,Japan + United States,0.28
+"baseline (3x, 80%)",1928,Japan + United Kingdom,0.0
+"baseline (3x, 80%)",1928,Japan + Germany,0.0
+"baseline (3x, 80%)",1928,United Kingdom + India,1.0
+"baseline (3x, 80%)",1928,United Kingdom + Australia,1.0
+"baseline (3x, 80%)",1928,United States + Canada,1.0
+"baseline (3x, 80%)",1928,Germany + France,0.0
+"baseline (3x, 80%)",1933,Japan + Korea,1.0
+"baseline (3x, 80%)",1933,Japan + Taiwan,1.0
+"baseline (3x, 80%)",1933,Japan + Kwantung,1.0
+"baseline (3x, 80%)",1933,Japan + Manchukuo,1.0
+"baseline (3x, 80%)",1933,Japan + China,1.0
+"baseline (3x, 80%)",1933,Japan + Hong Kong,1.0
+"baseline (3x, 80%)",1933,Japan + British Malaya,1.0
+"baseline (3x, 80%)",1933,Japan + Dutch East Indies,1.0
+"baseline (3x, 80%)",1933,Japan + India,0.0
+"baseline (3x, 80%)",1933,Japan + United States,1.0
+"baseline (3x, 80%)",1933,Japan + United Kingdom,0.0
+"baseline (3x, 80%)",1933,Japan + Germany,0.0
+"baseline (3x, 80%)",1933,United Kingdom + India,1.0
+"baseline (3x, 80%)",1933,United Kingdom + Australia,1.0
+"baseline (3x, 80%)",1933,United States + Canada,1.0
+"baseline (3x, 80%)",1933,Germany + France,0.0
+cut 2x,1913,Japan + Korea,1.0
+cut 2x,1913,Japan + Taiwan,1.0
+cut 2x,1913,Japan + Kwantung,1.0
+cut 2x,1913,Japan + China,1.0
+cut 2x,1913,Japan + Hong Kong,1.0
+cut 2x,1913,Japan + British Malaya,1.0
+cut 2x,1913,Japan + Dutch East Indies,0.0
+cut 2x,1913,Japan + India,0.0
+cut 2x,1913,Japan + United States,0.0
+cut 2x,1913,Japan + United Kingdom,0.0
+cut 2x,1913,Japan + Germany,0.0
+cut 2x,1913,United Kingdom + India,1.0
+cut 2x,1913,United Kingdom + Australia,1.0
+cut 2x,1913,United States + Canada,1.0
+cut 2x,1913,Germany + France,0.0
+cut 2x,1923,Japan + Korea,1.0
+cut 2x,1923,Japan + Taiwan,1.0
+cut 2x,1923,Japan + Kwantung,1.0
+cut 2x,1923,Japan + Manchukuo,1.0
+cut 2x,1923,Japan + China,1.0
+cut 2x,1923,Japan + Hong Kong,1.0
+cut 2x,1923,Japan + British Malaya,1.0
+cut 2x,1923,Japan + Dutch East Indies,1.0
+cut 2x,1923,Japan + India,0.0
+cut 2x,1923,Japan + United States,0.19
+cut 2x,1923,Japan + United Kingdom,0.0
+cut 2x,1923,Japan + Germany,0.0
+cut 2x,1923,United Kingdom + India,1.0
+cut 2x,1923,United Kingdom + Australia,1.0
+cut 2x,1923,United States + Canada,1.0
+cut 2x,1923,Germany + France,0.0
+cut 2x,1928,Japan + Korea,1.0
+cut 2x,1928,Japan + Taiwan,1.0
+cut 2x,1928,Japan + Kwantung,1.0
+cut 2x,1928,Japan + Manchukuo,1.0
+cut 2x,1928,Japan + China,1.0
+cut 2x,1928,Japan + Hong Kong,1.0
+cut 2x,1928,Japan + British Malaya,0.26
+cut 2x,1928,Japan + Dutch East Indies,0.78
+cut 2x,1928,Japan + India,0.0
+cut 2x,1928,Japan + United States,0.26
+cut 2x,1928,Japan + United Kingdom,0.0
+cut 2x,1928,Japan + Germany,0.0
+cut 2x,1928,United Kingdom + India,1.0
+cut 2x,1928,United Kingdom + Australia,1.0
+cut 2x,1928,United States + Canada,1.0
+cut 2x,1928,Germany + France,0.01
+cut 2x,1933,Japan + Korea,1.0
+cut 2x,1933,Japan + Taiwan,1.0
+cut 2x,1933,Japan + Kwantung,1.0
+cut 2x,1933,Japan + Manchukuo,1.0
+cut 2x,1933,Japan + China,1.0
+cut 2x,1933,Japan + Hong Kong,1.0
+cut 2x,1933,Japan + British Malaya,1.0
+cut 2x,1933,Japan + Dutch East Indies,1.0
+cut 2x,1933,Japan + India,0.0
+cut 2x,1933,Japan + United States,1.0
+cut 2x,1933,Japan + United Kingdom,0.0
+cut 2x,1933,Japan + Germany,0.0
+cut 2x,1933,United Kingdom + India,1.0
+cut 2x,1933,United Kingdom + Australia,1.0
+cut 2x,1933,United States + Canada,1.0
+cut 2x,1933,Germany + France,0.0
+cut 5x,1913,Japan + Korea,1.0
+cut 5x,1913,Japan + Taiwan,1.0
+cut 5x,1913,Japan + Kwantung,1.0
+cut 5x,1913,Japan + China,1.0
+cut 5x,1913,Japan + Hong Kong,1.0
+cut 5x,1913,Japan + British Malaya,1.0
+cut 5x,1913,Japan + Dutch East Indies,0.0
+cut 5x,1913,Japan + India,0.0
+cut 5x,1913,Japan + United States,0.0
+cut 5x,1913,Japan + United Kingdom,0.0
+cut 5x,1913,Japan + Germany,0.0
+cut 5x,1913,United Kingdom + India,1.0
+cut 5x,1913,United Kingdom + Australia,1.0
+cut 5x,1913,United States + Canada,1.0
+cut 5x,1913,Germany + France,0.0
+cut 5x,1923,Japan + Korea,1.0
+cut 5x,1923,Japan + Taiwan,1.0
+cut 5x,1923,Japan + Kwantung,1.0
+cut 5x,1923,Japan + Manchukuo,1.0
+cut 5x,1923,Japan + China,1.0
+cut 5x,1923,Japan + Hong Kong,1.0
+cut 5x,1923,Japan + British Malaya,1.0
+cut 5x,1923,Japan + Dutch East Indies,1.0
+cut 5x,1923,Japan + India,0.0
+cut 5x,1923,Japan + United States,0.23
+cut 5x,1923,Japan + United Kingdom,0.0
+cut 5x,1923,Japan + Germany,0.0
+cut 5x,1923,United Kingdom + India,1.0
+cut 5x,1923,United Kingdom + Australia,1.0
+cut 5x,1923,United States + Canada,1.0
+cut 5x,1923,Germany + France,0.0
+cut 5x,1928,Japan + Korea,1.0
+cut 5x,1928,Japan + Taiwan,1.0
+cut 5x,1928,Japan + Kwantung,1.0
+cut 5x,1928,Japan + Manchukuo,1.0
+cut 5x,1928,Japan + China,1.0
+cut 5x,1928,Japan + Hong Kong,1.0
+cut 5x,1928,Japan + British Malaya,1.0
+cut 5x,1928,Japan + Dutch East Indies,1.0
+cut 5x,1928,Japan + India,0.0
+cut 5x,1928,Japan + United States,0.24
+cut 5x,1928,Japan + United Kingdom,0.0
+cut 5x,1928,Japan + Germany,0.0
+cut 5x,1928,United Kingdom + India,1.0
+cut 5x,1928,United Kingdom + Australia,1.0
+cut 5x,1928,United States + Canada,1.0
+cut 5x,1928,Germany + France,0.02
+cut 5x,1933,Japan + Korea,1.0
+cut 5x,1933,Japan + Taiwan,1.0
+cut 5x,1933,Japan + Kwantung,1.0
+cut 5x,1933,Japan + Manchukuo,1.0
+cut 5x,1933,Japan + China,1.0
+cut 5x,1933,Japan + Hong Kong,1.0
+cut 5x,1933,Japan + British Malaya,1.0
+cut 5x,1933,Japan + Dutch East Indies,1.0
+cut 5x,1933,Japan + India,0.0
+cut 5x,1933,Japan + United States,1.0
+cut 5x,1933,Japan + United Kingdom,0.0
+cut 5x,1933,Japan + Germany,0.0
+cut 5x,1933,United Kingdom + India,1.0
+cut 5x,1933,United Kingdom + Australia,1.0
+cut 5x,1933,United States + Canada,1.0
+cut 5x,1933,Germany + France,0.0
+no mirror test,1913,Japan + Korea,1.0
+no mirror test,1913,Japan + Taiwan,1.0
+no mirror test,1913,Japan + Kwantung,1.0
+no mirror test,1913,Japan + China,1.0
+no mirror test,1913,Japan + Hong Kong,1.0
+no mirror test,1913,Japan + British Malaya,1.0
+no mirror test,1913,Japan + Dutch East Indies,0.0
+no mirror test,1913,Japan + India,0.0
+no mirror test,1913,Japan + United States,0.0
+no mirror test,1913,Japan + United Kingdom,0.0
+no mirror test,1913,Japan + Germany,0.0
+no mirror test,1913,United Kingdom + India,1.0
+no mirror test,1913,United Kingdom + Australia,1.0
+no mirror test,1913,United States + Canada,1.0
+no mirror test,1913,Germany + France,0.0
+no mirror test,1923,Japan + Korea,1.0
+no mirror test,1923,Japan + Taiwan,1.0
+no mirror test,1923,Japan + Kwantung,1.0
+no mirror test,1923,Japan + Manchukuo,1.0
+no mirror test,1923,Japan + China,1.0
+no mirror test,1923,Japan + Hong Kong,1.0
+no mirror test,1923,Japan + British Malaya,1.0
+no mirror test,1923,Japan + Dutch East Indies,1.0
+no mirror test,1923,Japan + India,0.0
+no mirror test,1923,Japan + United States,0.35
+no mirror test,1923,Japan + United Kingdom,0.0
+no mirror test,1923,Japan + Germany,0.0
+no mirror test,1923,United Kingdom + India,1.0
+no mirror test,1923,United Kingdom + Australia,1.0
+no mirror test,1923,United States + Canada,1.0
+no mirror test,1923,Germany + France,0.0
+no mirror test,1928,Japan + Korea,1.0
+no mirror test,1928,Japan + Taiwan,1.0
+no mirror test,1928,Japan + Kwantung,1.0
+no mirror test,1928,Japan + Manchukuo,1.0
+no mirror test,1928,Japan + China,1.0
+no mirror test,1928,Japan + Hong Kong,1.0
+no mirror test,1928,Japan + British Malaya,1.0
+no mirror test,1928,Japan + Dutch East Indies,1.0
+no mirror test,1928,Japan + India,0.0
+no mirror test,1928,Japan + United States,0.29
+no mirror test,1928,Japan + United Kingdom,0.0
+no mirror test,1928,Japan + Germany,0.0
+no mirror test,1928,United Kingdom + India,1.0
+no mirror test,1928,United Kingdom + Australia,1.0
+no mirror test,1928,United States + Canada,1.0
+no mirror test,1928,Germany + France,0.0
+no mirror test,1933,Japan + Korea,1.0
+no mirror test,1933,Japan + Taiwan,1.0
+no mirror test,1933,Japan + Kwantung,1.0
+no mirror test,1933,Japan + Manchukuo,1.0
+no mirror test,1933,Japan + China,0.0
+no mirror test,1933,Japan + Hong Kong,0.0
+no mirror test,1933,Japan + British Malaya,0.0
+no mirror test,1933,Japan + Dutch East Indies,0.0
+no mirror test,1933,Japan + India,0.0
+no mirror test,1933,Japan + United States,1.0
+no mirror test,1933,Japan + United Kingdom,0.0
+no mirror test,1933,Japan + Germany,0.0
+no mirror test,1933,United Kingdom + India,1.0
+no mirror test,1933,United Kingdom + Australia,1.0
+no mirror test,1933,United States + Canada,1.0
+no mirror test,1933,Germany + France,1.0
+dominant 60%,1913,Japan + Korea,1.0
+dominant 60%,1913,Japan + Taiwan,1.0
+dominant 60%,1913,Japan + Kwantung,1.0
+dominant 60%,1913,Japan + China,1.0
+dominant 60%,1913,Japan + Hong Kong,1.0
+dominant 60%,1913,Japan + British Malaya,1.0
+dominant 60%,1913,Japan + Dutch East Indies,0.0
+dominant 60%,1913,Japan + India,0.0
+dominant 60%,1913,Japan + United States,0.0
+dominant 60%,1913,Japan + United Kingdom,0.0
+dominant 60%,1913,Japan + Germany,0.0
+dominant 60%,1913,United Kingdom + India,1.0
+dominant 60%,1913,United Kingdom + Australia,1.0
+dominant 60%,1913,United States + Canada,1.0
+dominant 60%,1913,Germany + France,0.0
+dominant 60%,1923,Japan + Korea,1.0
+dominant 60%,1923,Japan + Taiwan,1.0
+dominant 60%,1923,Japan + Kwantung,1.0
+dominant 60%,1923,Japan + Manchukuo,1.0
+dominant 60%,1923,Japan + China,1.0
+dominant 60%,1923,Japan + Hong Kong,1.0
+dominant 60%,1923,Japan + British Malaya,1.0
+dominant 60%,1923,Japan + Dutch East Indies,1.0
+dominant 60%,1923,Japan + India,0.0
+dominant 60%,1923,Japan + United States,0.19
+dominant 60%,1923,Japan + United Kingdom,0.0
+dominant 60%,1923,Japan + Germany,0.0
+dominant 60%,1923,United Kingdom + India,1.0
+dominant 60%,1923,United Kingdom + Australia,1.0
+dominant 60%,1923,United States + Canada,1.0
+dominant 60%,1923,Germany + France,0.0
+dominant 60%,1928,Japan + Korea,1.0
+dominant 60%,1928,Japan + Taiwan,1.0
+dominant 60%,1928,Japan + Kwantung,1.0
+dominant 60%,1928,Japan + Manchukuo,1.0
+dominant 60%,1928,Japan + China,1.0
+dominant 60%,1928,Japan + Hong Kong,1.0
+dominant 60%,1928,Japan + British Malaya,1.0
+dominant 60%,1928,Japan + Dutch East Indies,1.0
+dominant 60%,1928,Japan + India,0.0
+dominant 60%,1928,Japan + United States,0.28
+dominant 60%,1928,Japan + United Kingdom,0.0
+dominant 60%,1928,Japan + Germany,0.0
+dominant 60%,1928,United Kingdom + India,1.0
+dominant 60%,1928,United Kingdom + Australia,1.0
+dominant 60%,1928,United States + Canada,1.0
+dominant 60%,1928,Germany + France,0.02
+dominant 60%,1933,Japan + Korea,1.0
+dominant 60%,1933,Japan + Taiwan,1.0
+dominant 60%,1933,Japan + Kwantung,1.0
+dominant 60%,1933,Japan + Manchukuo,1.0
+dominant 60%,1933,Japan + China,1.0
+dominant 60%,1933,Japan + Hong Kong,1.0
+dominant 60%,1933,Japan + British Malaya,1.0
+dominant 60%,1933,Japan + Dutch East Indies,1.0
+dominant 60%,1933,Japan + India,0.0
+dominant 60%,1933,Japan + United States,1.0
+dominant 60%,1933,Japan + United Kingdom,0.0
+dominant 60%,1933,Japan + Germany,0.0
+dominant 60%,1933,United Kingdom + India,1.0
+dominant 60%,1933,United Kingdom + Australia,1.0
+dominant 60%,1933,United States + Canada,1.0
+dominant 60%,1933,Germany + France,0.0
+dominant 70%,1913,Japan + Korea,1.0
+dominant 70%,1913,Japan + Taiwan,1.0
+dominant 70%,1913,Japan + Kwantung,1.0
+dominant 70%,1913,Japan + China,1.0
+dominant 70%,1913,Japan + Hong Kong,1.0
+dominant 70%,1913,Japan + British Malaya,1.0
+dominant 70%,1913,Japan + Dutch East Indies,0.0
+dominant 70%,1913,Japan + India,0.0
+dominant 70%,1913,Japan + United States,0.0
+dominant 70%,1913,Japan + United Kingdom,0.0
+dominant 70%,1913,Japan + Germany,0.0
+dominant 70%,1913,United Kingdom + India,1.0
+dominant 70%,1913,United Kingdom + Australia,1.0
+dominant 70%,1913,United States + Canada,1.0
+dominant 70%,1913,Germany + France,0.0
+dominant 70%,1923,Japan + Korea,1.0
+dominant 70%,1923,Japan + Taiwan,1.0
+dominant 70%,1923,Japan + Kwantung,1.0
+dominant 70%,1923,Japan + Manchukuo,1.0
+dominant 70%,1923,Japan + China,1.0
+dominant 70%,1923,Japan + Hong Kong,1.0
+dominant 70%,1923,Japan + British Malaya,1.0
+dominant 70%,1923,Japan + Dutch East Indies,1.0
+dominant 70%,1923,Japan + India,0.0
+dominant 70%,1923,Japan + United States,0.22
+dominant 70%,1923,Japan + United Kingdom,0.0
+dominant 70%,1923,Japan + Germany,0.0
+dominant 70%,1923,United Kingdom + India,1.0
+dominant 70%,1923,United Kingdom + Australia,1.0
+dominant 70%,1923,United States + Canada,1.0
+dominant 70%,1923,Germany + France,0.0
+dominant 70%,1928,Japan + Korea,1.0
+dominant 70%,1928,Japan + Taiwan,1.0
+dominant 70%,1928,Japan + Kwantung,1.0
+dominant 70%,1928,Japan + Manchukuo,1.0
+dominant 70%,1928,Japan + China,1.0
+dominant 70%,1928,Japan + Hong Kong,1.0
+dominant 70%,1928,Japan + British Malaya,1.0
+dominant 70%,1928,Japan + Dutch East Indies,1.0
+dominant 70%,1928,Japan + India,0.0
+dominant 70%,1928,Japan + United States,0.29
+dominant 70%,1928,Japan + United Kingdom,0.0
+dominant 70%,1928,Japan + Germany,0.0
+dominant 70%,1928,United Kingdom + India,1.0
+dominant 70%,1928,United Kingdom + Australia,1.0
+dominant 70%,1928,United States + Canada,1.0
+dominant 70%,1928,Germany + France,0.0
+dominant 70%,1933,Japan + Korea,1.0
+dominant 70%,1933,Japan + Taiwan,1.0
+dominant 70%,1933,Japan + Kwantung,1.0
+dominant 70%,1933,Japan + Manchukuo,1.0
+dominant 70%,1933,Japan + China,1.0
+dominant 70%,1933,Japan + Hong Kong,1.0
+dominant 70%,1933,Japan + British Malaya,1.0
+dominant 70%,1933,Japan + Dutch East Indies,1.0
+dominant 70%,1933,Japan + India,0.0
+dominant 70%,1933,Japan + United States,1.0
+dominant 70%,1933,Japan + United Kingdom,0.0
+dominant 70%,1933,Japan + Germany,0.0
+dominant 70%,1933,United Kingdom + India,1.0
+dominant 70%,1933,United Kingdom + Australia,1.0
+dominant 70%,1933,United States + Canada,1.0
+dominant 70%,1933,Germany + France,0.0
+dominant 90%,1913,Japan + Korea,1.0
+dominant 90%,1913,Japan + Taiwan,1.0
+dominant 90%,1913,Japan + Kwantung,1.0
+dominant 90%,1913,Japan + China,1.0
+dominant 90%,1913,Japan + Hong Kong,1.0
+dominant 90%,1913,Japan + British Malaya,1.0
+dominant 90%,1913,Japan + Dutch East Indies,0.0
+dominant 90%,1913,Japan + India,0.0
+dominant 90%,1913,Japan + United States,0.0
+dominant 90%,1913,Japan + United Kingdom,0.0
+dominant 90%,1913,Japan + Germany,0.0
+dominant 90%,1913,United Kingdom + India,1.0
+dominant 90%,1913,United Kingdom + Australia,1.0
+dominant 90%,1913,United States + Canada,1.0
+dominant 90%,1913,Germany + France,0.0
+dominant 90%,1923,Japan + Korea,1.0
+dominant 90%,1923,Japan + Taiwan,1.0
+dominant 90%,1923,Japan + Kwantung,1.0
+dominant 90%,1923,Japan + Manchukuo,1.0
+dominant 90%,1923,Japan + China,1.0
+dominant 90%,1923,Japan + Hong Kong,1.0
+dominant 90%,1923,Japan + British Malaya,1.0
+dominant 90%,1923,Japan + Dutch East Indies,1.0
+dominant 90%,1923,Japan + India,0.0
+dominant 90%,1923,Japan + United States,0.23
+dominant 90%,1923,Japan + United Kingdom,0.0
+dominant 90%,1923,Japan + Germany,0.0
+dominant 90%,1923,United Kingdom + India,1.0
+dominant 90%,1923,United Kingdom + Australia,1.0
+dominant 90%,1923,United States + Canada,1.0
+dominant 90%,1923,Germany + France,0.0
+dominant 90%,1928,Japan + Korea,1.0
+dominant 90%,1928,Japan + Taiwan,1.0
+dominant 90%,1928,Japan + Kwantung,1.0
+dominant 90%,1928,Japan + Manchukuo,1.0
+dominant 90%,1928,Japan + China,1.0
+dominant 90%,1928,Japan + Hong Kong,1.0
+dominant 90%,1928,Japan + British Malaya,1.0
+dominant 90%,1928,Japan + Dutch East Indies,1.0
+dominant 90%,1928,Japan + India,0.0
+dominant 90%,1928,Japan + United States,0.31
+dominant 90%,1928,Japan + United Kingdom,0.0
+dominant 90%,1928,Japan + Germany,0.0
+dominant 90%,1928,United Kingdom + India,1.0
+dominant 90%,1928,United Kingdom + Australia,1.0
+dominant 90%,1928,United States + Canada,1.0
+dominant 90%,1928,Germany + France,0.01
+dominant 90%,1933,Japan + Korea,1.0
+dominant 90%,1933,Japan + Taiwan,1.0
+dominant 90%,1933,Japan + Kwantung,1.0
+dominant 90%,1933,Japan + Manchukuo,1.0
+dominant 90%,1933,Japan + China,1.0
+dominant 90%,1933,Japan + Hong Kong,1.0
+dominant 90%,1933,Japan + British Malaya,1.0
+dominant 90%,1933,Japan + Dutch East Indies,1.0
+dominant 90%,1933,Japan + India,0.0
+dominant 90%,1933,Japan + United States,1.0
+dominant 90%,1933,Japan + United Kingdom,0.0
+dominant 90%,1933,Japan + Germany,0.0
+dominant 90%,1933,United Kingdom + India,1.0
+dominant 90%,1933,United Kingdom + Australia,1.0
+dominant 90%,1933,United States + Canada,1.0
+dominant 90%,1933,Germany + France,0.0
+combined never assigned,1913,Japan + Korea,1.0
+combined never assigned,1913,Japan + Taiwan,1.0
+combined never assigned,1913,Japan + Kwantung,1.0
+combined never assigned,1913,Japan + China,1.0
+combined never assigned,1913,Japan + Hong Kong,1.0
+combined never assigned,1913,Japan + British Malaya,1.0
+combined never assigned,1913,Japan + Dutch East Indies,0.0
+combined never assigned,1913,Japan + India,0.0
+combined never assigned,1913,Japan + United States,0.0
+combined never assigned,1913,Japan + United Kingdom,0.0
+combined never assigned,1913,Japan + Germany,0.0
+combined never assigned,1913,United Kingdom + India,1.0
+combined never assigned,1913,United Kingdom + Australia,1.0
+combined never assigned,1913,United States + Canada,1.0
+combined never assigned,1913,Germany + France,0.0
+combined never assigned,1923,Japan + Korea,1.0
+combined never assigned,1923,Japan + Taiwan,1.0
+combined never assigned,1923,Japan + Kwantung,1.0
+combined never assigned,1923,Japan + Manchukuo,1.0
+combined never assigned,1923,Japan + China,0.73
+combined never assigned,1923,Japan + Hong Kong,0.73
+combined never assigned,1923,Japan + British Malaya,0.68
+combined never assigned,1923,Japan + Dutch East Indies,0.68
+combined never assigned,1923,Japan + India,0.0
+combined never assigned,1923,Japan + United States,0.4
+combined never assigned,1923,Japan + United Kingdom,0.0
+combined never assigned,1923,Japan + Germany,0.0
+combined never assigned,1923,United Kingdom + India,1.0
+combined never assigned,1923,United Kingdom + Australia,1.0
+combined never assigned,1923,United States + Canada,1.0
+combined never assigned,1923,Germany + France,0.0
+combined never assigned,1928,Japan + Korea,1.0
+combined never assigned,1928,Japan + Taiwan,1.0
+combined never assigned,1928,Japan + Kwantung,1.0
+combined never assigned,1928,Japan + Manchukuo,1.0
+combined never assigned,1928,Japan + China,1.0
+combined never assigned,1928,Japan + Hong Kong,1.0
+combined never assigned,1928,Japan + British Malaya,1.0
+combined never assigned,1928,Japan + Dutch East Indies,0.86
+combined never assigned,1928,Japan + India,0.0
+combined never assigned,1928,Japan + United States,0.49
+combined never assigned,1928,Japan + United Kingdom,0.0
+combined never assigned,1928,Japan + Germany,0.0
+combined never assigned,1928,United Kingdom + India,1.0
+combined never assigned,1928,United Kingdom + Australia,1.0
+combined never assigned,1928,United States + Canada,1.0
+combined never assigned,1928,Germany + France,0.0
+combined never assigned,1933,Japan + Korea,1.0
+combined never assigned,1933,Japan + Taiwan,1.0
+combined never assigned,1933,Japan + Kwantung,1.0
+combined never assigned,1933,Japan + Manchukuo,1.0
+combined never assigned,1933,Japan + China,1.0
+combined never assigned,1933,Japan + Hong Kong,1.0
+combined never assigned,1933,Japan + British Malaya,1.0
+combined never assigned,1933,Japan + Dutch East Indies,1.0
+combined never assigned,1933,Japan + India,1.0
+combined never assigned,1933,Japan + United States,0.25
+combined never assigned,1933,Japan + United Kingdom,0.0
+combined never assigned,1933,Japan + Germany,0.0
+combined never assigned,1933,United Kingdom + India,0.0
+combined never assigned,1933,United Kingdom + Australia,1.0
+combined never assigned,1933,United States + Canada,1.0
+combined never assigned,1933,Germany + France,0.0

@@ -1,0 +1,257 @@
+year,anchor,node,share_of_runs_together
+1913,Japan,Korea,1.0
+1913,United Kingdom,Korea,0.0
+1913,United States,Korea,0.0
+1913,Germany,Korea,0.0
+1913,Japan,Taiwan,1.0
+1913,United Kingdom,Taiwan,0.0
+1913,United States,Taiwan,0.0
+1913,Germany,Taiwan,0.0
+1913,Japan,Kwantung,1.0
+1913,United Kingdom,Kwantung,0.0
+1913,United States,Kwantung,0.0
+1913,Germany,Kwantung,0.0
+1913,Japan,China,1.0
+1913,United Kingdom,China,0.0
+1913,United States,China,0.0
+1913,Germany,China,0.0
+1913,Japan,Hong Kong,1.0
+1913,United Kingdom,Hong Kong,0.0
+1913,United States,Hong Kong,0.0
+1913,Germany,Hong Kong,0.0
+1913,Japan,India,0.0
+1913,United Kingdom,India,1.0
+1913,United States,India,0.0
+1913,Germany,India,0.0
+1913,Japan,British Malaya,1.0
+1913,United Kingdom,British Malaya,0.0
+1913,United States,British Malaya,0.0
+1913,Germany,British Malaya,0.0
+1913,Japan,Dutch East Indies,0.0
+1913,United Kingdom,Dutch East Indies,0.0
+1913,United States,Dutch East Indies,0.0
+1913,Germany,Dutch East Indies,1.0
+1913,Japan,Philippines,0.0
+1913,United Kingdom,Philippines,0.0
+1913,United States,Philippines,1.0
+1913,Germany,Philippines,0.0
+1913,Japan,Siam,1.0
+1913,United Kingdom,Siam,0.0
+1913,United States,Siam,0.0
+1913,Germany,Siam,0.0
+1913,Japan,Australia,0.0
+1913,United Kingdom,Australia,1.0
+1913,United States,Australia,0.0
+1913,Germany,Australia,0.0
+1913,Japan,Canada,0.0
+1913,United Kingdom,Canada,0.0
+1913,United States,Canada,1.0
+1913,Germany,Canada,0.0
+1913,Japan,United Kingdom,0.0
+1913,United States,United Kingdom,0.0
+1913,Germany,United Kingdom,0.0
+1913,Japan,United States,0.0
+1913,United Kingdom,United States,0.0
+1913,Germany,United States,0.0
+1913,Japan,Germany,0.0
+1913,United Kingdom,Germany,0.0
+1913,United States,Germany,0.0
+1913,Japan,France,0.0
+1913,United Kingdom,France,0.0
+1913,United States,France,0.0
+1913,Germany,France,0.0
+1923,Japan,Korea,1.0
+1923,United Kingdom,Korea,0.0
+1923,United States,Korea,0.25
+1923,Germany,Korea,0.0
+1923,Japan,Taiwan,1.0
+1923,United Kingdom,Taiwan,0.0
+1923,United States,Taiwan,0.25
+1923,Germany,Taiwan,0.0
+1923,Japan,Kwantung,1.0
+1923,United Kingdom,Kwantung,0.0
+1923,United States,Kwantung,0.25
+1923,Germany,Kwantung,0.0
+1923,Japan,Manchukuo,1.0
+1923,United Kingdom,Manchukuo,0.0
+1923,United States,Manchukuo,0.25
+1923,Germany,Manchukuo,0.0
+1923,Japan,China,1.0
+1923,United Kingdom,China,0.0
+1923,United States,China,0.25
+1923,Germany,China,0.0
+1923,Japan,Hong Kong,1.0
+1923,United Kingdom,Hong Kong,0.0
+1923,United States,Hong Kong,0.25
+1923,Germany,Hong Kong,0.0
+1923,Japan,India,0.0
+1923,United Kingdom,India,1.0
+1923,United States,India,0.0
+1923,Germany,India,0.0
+1923,Japan,British Malaya,1.0
+1923,United Kingdom,British Malaya,0.0
+1923,United States,British Malaya,0.25
+1923,Germany,British Malaya,0.0
+1923,Japan,Dutch East Indies,1.0
+1923,United Kingdom,Dutch East Indies,0.0
+1923,United States,Dutch East Indies,0.25
+1923,Germany,Dutch East Indies,0.0
+1923,Japan,Philippines,0.25
+1923,United Kingdom,Philippines,0.0
+1923,United States,Philippines,1.0
+1923,Germany,Philippines,0.0
+1923,Japan,Siam,1.0
+1923,United Kingdom,Siam,0.0
+1923,United States,Siam,0.25
+1923,Germany,Siam,0.0
+1923,Japan,Australia,0.0
+1923,United Kingdom,Australia,1.0
+1923,United States,Australia,0.0
+1923,Germany,Australia,0.0
+1923,Japan,Canada,0.25
+1923,United Kingdom,Canada,0.0
+1923,United States,Canada,1.0
+1923,Germany,Canada,0.0
+1923,Japan,United Kingdom,0.0
+1923,United States,United Kingdom,0.0
+1923,Germany,United Kingdom,0.0
+1923,Japan,United States,0.25
+1923,United Kingdom,United States,0.0
+1923,Germany,United States,0.0
+1923,Japan,Germany,0.0
+1923,United Kingdom,Germany,0.0
+1923,United States,Germany,0.0
+1923,Japan,France,0.0
+1923,United Kingdom,France,0.0
+1923,United States,France,0.0
+1923,Germany,France,0.0
+1928,Japan,Korea,1.0
+1928,United Kingdom,Korea,0.0
+1928,United States,Korea,0.28
+1928,Germany,Korea,0.0
+1928,Japan,Taiwan,1.0
+1928,United Kingdom,Taiwan,0.0
+1928,United States,Taiwan,0.28
+1928,Germany,Taiwan,0.0
+1928,Japan,Kwantung,1.0
+1928,United Kingdom,Kwantung,0.0
+1928,United States,Kwantung,0.28
+1928,Germany,Kwantung,0.0
+1928,Japan,Manchukuo,1.0
+1928,United Kingdom,Manchukuo,0.0
+1928,United States,Manchukuo,0.28
+1928,Germany,Manchukuo,0.0
+1928,Japan,China,1.0
+1928,United Kingdom,China,0.0
+1928,United States,China,0.28
+1928,Germany,China,0.0
+1928,Japan,Hong Kong,1.0
+1928,United Kingdom,Hong Kong,0.0
+1928,United States,Hong Kong,0.28
+1928,Germany,Hong Kong,0.0
+1928,Japan,India,0.0
+1928,United Kingdom,India,1.0
+1928,United States,India,0.0
+1928,Germany,India,0.0
+1928,Japan,British Malaya,1.0
+1928,United Kingdom,British Malaya,0.0
+1928,United States,British Malaya,0.28
+1928,Germany,British Malaya,0.0
+1928,Japan,Dutch East Indies,1.0
+1928,United Kingdom,Dutch East Indies,0.0
+1928,United States,Dutch East Indies,0.28
+1928,Germany,Dutch East Indies,0.0
+1928,Japan,Philippines,0.28
+1928,United Kingdom,Philippines,0.0
+1928,United States,Philippines,1.0
+1928,Germany,Philippines,0.0
+1928,Japan,Siam,1.0
+1928,United Kingdom,Siam,0.0
+1928,United States,Siam,0.28
+1928,Germany,Siam,0.0
+1928,Japan,Australia,0.0
+1928,United Kingdom,Australia,1.0
+1928,United States,Australia,0.0
+1928,Germany,Australia,0.0
+1928,Japan,Canada,0.28
+1928,United Kingdom,Canada,0.0
+1928,United States,Canada,1.0
+1928,Germany,Canada,0.0
+1928,Japan,United Kingdom,0.0
+1928,United States,United Kingdom,0.0
+1928,Germany,United Kingdom,0.0
+1928,Japan,United States,0.28
+1928,United Kingdom,United States,0.0
+1928,Germany,United States,0.0
+1928,Japan,Germany,0.0
+1928,United Kingdom,Germany,0.0
+1928,United States,Germany,0.0
+1928,Japan,France,0.0
+1928,United Kingdom,France,0.0
+1928,United States,France,0.0
+1928,Germany,France,0.0
+1933,Japan,Korea,1.0
+1933,United Kingdom,Korea,0.0
+1933,United States,Korea,1.0
+1933,Germany,Korea,0.0
+1933,Japan,Taiwan,1.0
+1933,United Kingdom,Taiwan,0.0
+1933,United States,Taiwan,1.0
+1933,Germany,Taiwan,0.0
+1933,Japan,Kwantung,1.0
+1933,United Kingdom,Kwantung,0.0
+1933,United States,Kwantung,1.0
+1933,Germany,Kwantung,0.0
+1933,Japan,Manchukuo,1.0
+1933,United Kingdom,Manchukuo,0.0
+1933,United States,Manchukuo,1.0
+1933,Germany,Manchukuo,0.0
+1933,Japan,China,1.0
+1933,United Kingdom,China,0.0
+1933,United States,China,1.0
+1933,Germany,China,0.0
+1933,Japan,Hong Kong,1.0
+1933,United Kingdom,Hong Kong,0.0
+1933,United States,Hong Kong,1.0
+1933,Germany,Hong Kong,0.0
+1933,Japan,India,0.0
+1933,United Kingdom,India,1.0
+1933,United States,India,0.0
+1933,Germany,India,0.0
+1933,Japan,British Malaya,1.0
+1933,United Kingdom,British Malaya,0.0
+1933,United States,British Malaya,1.0
+1933,Germany,British Malaya,0.0
+1933,Japan,Dutch East Indies,1.0
+1933,United Kingdom,Dutch East Indies,0.0
+1933,United States,Dutch East Indies,1.0
+1933,Germany,Dutch East Indies,0.0
+1933,Japan,Philippines,1.0
+1933,United Kingdom,Philippines,0.0
+1933,United States,Philippines,1.0
+1933,Germany,Philippines,0.0
+1933,Japan,Siam,1.0
+1933,United Kingdom,Siam,0.0
+1933,United States,Siam,1.0
+1933,Germany,Siam,0.0
+1933,Japan,Australia,0.0
+1933,United Kingdom,Australia,1.0
+1933,United States,Australia,0.0
+1933,Germany,Australia,0.0
+1933,Japan,Canada,1.0
+1933,United Kingdom,Canada,0.0
+1933,United States,Canada,1.0
+1933,Germany,Canada,0.0
+1933,Japan,United Kingdom,0.0
+1933,United States,United Kingdom,0.0
+1933,Germany,United Kingdom,0.0
+1933,Japan,United States,1.0
+1933,United Kingdom,United States,0.0
+1933,Germany,United States,0.0
+1933,Japan,Germany,0.0
+1933,United Kingdom,Germany,0.0
+1933,United States,Germany,0.0
+1933,Japan,France,0.0
+1933,United Kingdom,France,0.0
+1933,United States,France,0.0
+1933,Germany,France,0.0

@@ -1,0 +1,5 @@
+year,nodes,edges,trade_gbp_m,modularity_best,modularity_min,communities_best,japan_group_top
+1913,287,2766,4676,0.2,0.194,5,"China, Japan, British Malaya, Hong Kong, Siam, Dutch Colonies, Taiwan, Korea, Kwantung, Sumatra, Cochin China, Macao, Sarawak, British Colonies"
+1923,317,3498,5872,0.227,0.217,5,"Japan, China, Dutch East Indies, British Malaya, Hong Kong, Korea, French Indochina, Siam, Taiwan, Kwantung, Dutch Colonies, Manchukuo, Sarawak, British Colonies"
+1928,306,4280,7526,0.213,0.205,5,"Japan, China, Dutch East Indies, British Malaya, Hong Kong, Korea, French Indochina, Siam, Taiwan, Kwantung, Manchukuo, Sarawak, Hawaii (Sandwich Is.), British Colonies"
+1933,300,4577,3962,0.25,0.248,6,"United States, Japan, Canada, China, Dutch East Indies, Brazil, British Malaya, Korea, Philippines, Mexico, Hong Kong, Cuba, Colombia (New Granada) (Gran Colombia), Taiwan"

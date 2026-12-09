@@ -1,0 +1,33 @@
+variant,year,nodes,trade_gbp_m,modularity_best
+"baseline (3x, 80%)",1913,287,4676,0.2
+"baseline (3x, 80%)",1923,317,5872,0.227
+"baseline (3x, 80%)",1928,306,7526,0.213
+"baseline (3x, 80%)",1933,300,3962,0.25
+cut 2x,1913,287,4677,0.2
+cut 2x,1923,317,5875,0.227
+cut 2x,1928,305,7368,0.211
+cut 2x,1933,298,3963,0.25
+cut 5x,1913,287,4745,0.207
+cut 5x,1923,317,5872,0.227
+cut 5x,1928,306,7526,0.213
+cut 5x,1933,300,3962,0.25
+no mirror test,1913,287,4745,0.207
+no mirror test,1923,317,6228,0.25
+no mirror test,1928,306,7523,0.213
+no mirror test,1933,300,4628,0.292
+dominant 60%,1913,287,4677,0.2
+dominant 60%,1923,317,5872,0.227
+dominant 60%,1928,306,7527,0.213
+dominant 60%,1933,300,3963,0.249
+dominant 70%,1913,287,4677,0.2
+dominant 70%,1923,317,5872,0.227
+dominant 70%,1928,306,7527,0.213
+dominant 70%,1933,300,3962,0.25
+dominant 90%,1913,287,4676,0.2
+dominant 90%,1923,317,5870,0.227
+dominant 90%,1928,306,7524,0.213
+dominant 90%,1933,300,3957,0.25
+combined never assigned,1913,286,4643,0.2
+combined never assigned,1923,316,5814,0.229
+combined never assigned,1928,306,7432,0.213
+combined never assigned,1933,298,3853,0.25
