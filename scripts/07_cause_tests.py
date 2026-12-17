@@ -223,7 +223,7 @@ def figures(f, q, k, s, g):
     a.set_title("Taiwan's shipments to Japan by SITC group, % of Japan's imports", loc="left", fontsize=10)
     for a in axs:
         a.legend(frameon=False, fontsize=8, loc="upper left"); a.spines[["top", "right"]].set_visible(False); a.set_xlim(Y0 - .6, Y1 + .6)
-    fig.suptitle("Tariff integration: dotted lines = Korea annexed 1910, Korea tariff change 1920 (dates I still need to verify)",
+    fig.suptitle("Tariff integration: dotted lines = Korea annexed 1910, Korea tariff change 1920",
                  x=.01, ha="left")
     fig.tight_layout(); fig.savefig(FIG / "fig7_tariff.png", dpi=150); plt.close(fig)
 
