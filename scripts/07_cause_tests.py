@@ -15,7 +15,8 @@ are "unallocated". Boundary rules: decision 34 in docs/data_biography.md.
                   as script 03, so it can be read against Figure 1).
 3. quantities     rice and sugar in 斤 (catty). 1 担 (picul) = 100 斤 and 1 百斤 = 100 斤 are
                   unit definitions, not estimates. Rice from 1936 is counted in 袋 (bags,
-                  size not printed): left missing, never converted.
+                  size not printed): left missing, never converted. Also given in thousand
+                  metric tons, at 1 斤 = 0.6 kg (decision 40), so readers need no old units.
 4. food_korea     SITC 0 share of Korea's exports to ALL partners (6.3.2). Korea has no
                   partner-by-goods table except 1910 and 1939 (6.3.4); 1910 is shown.
 5. tariff         Japan's share of each colony's own trade (Korea yearly from CD6.3.1/2;
@@ -48,6 +49,7 @@ GROUPS = ["rice", "sugar", "other_food", "nonfood", "unallocated"]
 LABEL = {"rice": "Rice", "sugar": "Sugar", "other_food": "Other food (SITC 0)",
          "nonfood": "All other goods", "unallocated": "Unallocated (98, 99)"}
 CATTY = {"斤": 1, "担": 100, "百斤": 100}
+KG_PER_CATTY = 0.6   # Japanese kin (斤) = 160 monme = 600 g; decision 40
 SITC = {0: "0 Food", 1: "1 Beverages, tobacco", 2: "2 Crude materials", 3: "3 Fuels", 4: "4 Oils, fats",
         5: "5 Chemicals", 6: "6 Manufactures by material", 7: "7 Machinery", 8: "8 Misc. manufactures"}
 
@@ -120,7 +122,8 @@ def quantities(t):
     out = q.groupby(["year", "group"]).catty.sum(min_count=1).unstack()
     for g in ("rice", "sugar"):   # a year with any value in an unconvertible unit is missing, not partial
         out.loc[[y for (y, gg) in bad.index if gg == g], g] = np.nan
-    out = (out / 1e6).add_suffix("_million_catty")
+    out = pd.concat([(out / 1e6).add_suffix("_million_catty"),
+                     (out * KG_PER_CATTY / 1e6).add_suffix("_thousand_t")], axis=1)   # kg / 1e6 = thousand t
     out.reset_index().to_csv(OUT / "food_taiwan_quantity.csv", index=False)
     return out
 
@@ -149,8 +152,8 @@ def periods(f, q, k):
             "Taiwan rice, % of Japan's imports": f.rice_pct_of_japan_imports,
             "Taiwan sugar, % of Japan's imports": f.sugar_pct_of_japan_imports,
             "Taiwan food, % of Japan's imports": f.food_pct_of_japan_imports,
-            "Taiwan rice, million catty": q.rice_million_catty,
-            "Taiwan sugar, million catty": q.sugar_million_catty,
+            "Taiwan rice, thousand metric tons": q.rice_thousand_t,
+            "Taiwan sugar, thousand metric tons": q.sugar_thousand_t,
             "Korea food, % of exports to all partners": k.food_pct_of_all_exports}
     d = pd.DataFrame(cols)
     bins = {"1900-09": (1900, 1909), "1910-19": (1910, 1919), "1920-29": (1920, 1929), "1930-37": (1930, 1937)}
@@ -191,9 +194,9 @@ def figures(f, q, k, s, g):
         a.plot(f.index, f[f"{col}_pct_of_japan_imports"], label=LABEL[col], color=c)
     a.set_title("Taiwan's food to Japan, % of Japan's total imports", loc="left", fontsize=10)
     a = axs[1]
-    a.plot(q.index, q.rice_million_catty, label="Rice", color="#2a78d6")
-    a.plot(q.index, q.sugar_million_catty, label="Sugar", color="#eb6834")
-    a.set_title("Taiwan to Japan, quantity (million catty)", loc="left", fontsize=10)
+    a.plot(q.index, q.rice_thousand_t, label="Rice", color="#2a78d6")
+    a.plot(q.index, q.sugar_thousand_t, label="Sugar", color="#eb6834")
+    a.set_title("Taiwan to Japan, quantity (thousand metric tons)", loc="left", fontsize=10)
     a = axs[2]
     a.plot(k.index, k.food_pct_of_all_exports, label="Food (SITC 0), % of Korea's exports", color="#9467bd")
     a.plot(k.index, k.japan_pct_of_korea_exports, label="Japan, % of Korea's exports", color="#7f7f7f", ls="--")
@@ -201,7 +204,7 @@ def figures(f, q, k, s, g):
     for a in axs:
         a.axvline(1918.5, color="grey", ls=":", lw=.9); a.axvline(1929.5, color="grey", ls="--", lw=.8)
         a.legend(frameon=False, fontsize=8); a.spines[["top", "right"]].set_visible(False); a.set_xlim(Y0, Y1)
-    fig.suptitle("Figure 6. Colonial food: dotted line = 1918 Rice Riots, dashed = 1929", x=.01, ha="left")
+    fig.suptitle("Colonial food: dotted line = 1918 Rice Riots, dashed = 1929", x=.01, ha="left")
     fig.tight_layout(); fig.savefig(FIG / "fig6_food.png", dpi=150); plt.close(fig)
 
     fig, axs = plt.subplots(1, 2, figsize=(13, 4.6))
@@ -220,7 +223,7 @@ def figures(f, q, k, s, g):
     a.set_title("Taiwan's shipments to Japan by SITC group, % of Japan's imports", loc="left", fontsize=10)
     for a in axs:
         a.legend(frameon=False, fontsize=8, loc="upper left"); a.spines[["top", "right"]].set_visible(False); a.set_xlim(Y0 - .6, Y1 + .6)
-    fig.suptitle("Figure 7. Tariff integration: dotted lines = Korea annexed 1910, Korea tariff change 1920 (dates I still need to verify)",
+    fig.suptitle("Tariff integration: dotted lines = Korea annexed 1910, Korea tariff change 1920 (dates I still need to verify)",
                  x=.01, ha="left")
     fig.tight_layout(); fig.savefig(FIG / "fig7_tariff.png", dpi=150); plt.close(fig)
 

@@ -6,11 +6,11 @@ In plain language
 The notebook's figures have several panels and small type, which is fine on screen but
 unreadable on a projector. This script redraws five of them for slides: one message per
 chart, large type, the deck's colours. It reads ONLY saved results (no new numbers):
-  slide_share.png      Figure 1 (core empire share, exports and imports)
-  slide_food.png       Figure 6, middle panel (Taiwan rice and sugar to Japan, quantity)
+  slide_share.png      fig1_empire_share.png (core empire share, exports and imports)
+  slide_food.png       fig6_food.png, middle panel (Taiwan rice and sugar to Japan, thousand metric tons)
   slide_depression.png Figures 2-3 (US vs. core vs. wide share of Japan's exports)
-  slide_network.png    Figure 4, 1913 and 1933 only (best of 100 Louvain runs)
-  slide_blocs.png      Figure 8 as four bars (1929 and 1937, exports and imports)
+  slide_network.png    fig4_networks.png, 1913 and 1933 only (best of 100 Louvain runs)
+  slide_blocs.png      fig8_categories.png as four bars (1929 and 1937, exports and imports)
 Images are sized for a 1920x1080 slide: width in inches x 100 = pixels on the slide,
 saved at 2x for sharpness.
 
@@ -69,14 +69,14 @@ def share():
 def food():
     q = pd.read_csv(OUT / "food_taiwan_quantity.csv").set_index("year")
     fig, ax = plt.subplots(figsize=(10.6, 6.2))
-    ax.plot(q.index, q.sugar_million_catty, color=RED, lw=3.5)
-    ax.plot(q.index, q.rice_million_catty, color=BLUE, lw=3.5)
-    end_label(ax, 1937, q.sugar_million_catty[1937], "Sugar", RED)
-    end_label(ax, 1935, q.rice_million_catty[1935], "Rice", BLUE)
+    ax.plot(q.index, q.sugar_thousand_t, color=RED, lw=3.5)
+    ax.plot(q.index, q.rice_thousand_t, color=BLUE, lw=3.5)
+    end_label(ax, 1937, q.sugar_thousand_t[1937], "Sugar", RED)
+    end_label(ax, 1935, q.rice_thousand_t[1935], "Rice", BLUE)
     ax.axvline(1918, color=INK, ls="--", lw=1.4)
-    ax.text(1918.4, 1480, "1918\nRice Riots", color=INK, fontsize=17, va="top")
-    ax.set_xlim(1900, 1937.5); ax.set_ylim(0, 1550)
-    ax.set_ylabel("Taiwan to Japan, million catty")
+    ax.text(1918.4, 890, "1918\nRice Riots", color=INK, fontsize=17, va="top")
+    ax.set_xlim(1900, 1937.5); ax.set_ylim(0, 930)
+    ax.set_ylabel("Taiwan to Japan, thousand metric tons")
     save(fig, "slide_food.png")
 
 

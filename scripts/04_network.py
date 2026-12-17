@@ -197,7 +197,7 @@ SHORT = {"United Kingdom": "UK", "United States": "US", "Dutch East Indies": "D.
 
 
 def draw_ring(ax, G, best, y):
-    """Same drawing as the notebook's Figure 4: the 22 largest traders plus Japan's empire on a
+    """Same drawing as the notebook's network figure: the 22 largest traders plus Japan's empire on a
     ring, grouped by community (Japan's first), colored by the anchor country in that community."""
     of = {n: i for i, c in enumerate(best) for n in c}
     def color(n):
@@ -245,7 +245,7 @@ def main():
     from matplotlib.patches import Patch
     fig.legend(handles=[Patch(color=c, label=f"{k}'s community") for k, c in RING_COL.items()]
                + [Patch(color="#8c564b", label="Japan and US together")], loc="lower center", ncol=6)
-    fig.suptitle("Figure 4. Largest traders and Japan's empire, colored by best run (ring grouped by community)")
+    fig.suptitle("Largest traders and Japan's empire, colored by best run (ring grouped by community)")
     fig.savefig(FIG / "fig4_networks.png", dpi=150, bbox_inches="tight"); plt.close(fig)
     S, C, R = pd.DataFrame(summ), pd.DataFrame(co), pd.DataFrame(res)
     S.to_csv(OUT / "network_summary.csv", index=False)

@@ -111,7 +111,7 @@ def figures(p, h, d, rate):
         ax.set_title({"Exp": "Japan's exports", "Imp": "Japan's imports"}[x], loc="left")
         ax.set_xlim(1899.4, 1937.6); ax.set_ylim(0, 102); ax.spines[["top", "right"]].set_visible(False)
     axs[0].set_ylabel("% of Japan's total trade"); axs[1].legend(frameon=False, fontsize=8, loc="center left", bbox_to_anchor=(1, .5))
-    fig.suptitle("Figure 8. Japan's trade by partner group (blank years = total missing)", x=.01, ha="left")
+    fig.suptitle("Japan's trade by partner group (blank years = total missing)", x=.01, ha="left")
     fig.tight_layout(); fig.savefig(FIG / "fig8_categories.png", dpi=150); plt.close(fig)
 
     fig, axs = plt.subplots(1, 3, figsize=(16, 4.6))
@@ -127,7 +127,7 @@ def figures(p, h, d, rate):
     r = rate.loc[1928:1937]
     axs[2].plot(r.index, r.values, color="#333333"); axs[2].set_title("Yen per pound (RICardo)", loc="left", fontsize=10)
     axs[2].spines[["top", "right"]].set_visible(False)
-    fig.suptitle("Figure 9. Devaluation test (values, not volumes: no export price index); dashed line = yen off gold, Dec 1931",
+    fig.suptitle("Devaluation test (values, not volumes: no export price index); dashed line = yen off gold, Dec 1931",
                  x=.01, ha="left")
     fig.tight_layout(); fig.savefig(FIG / "fig9_devaluation.png", dpi=150); plt.close(fig)
 
